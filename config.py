@@ -202,6 +202,9 @@ GARCH_Q = 1                           # ARCH lag order
 GARCH_DIST = "normal"                 # Error distribution (swap to 't' for fat tails)
 
 # ─── Scoring Thresholds ──────────────────────────────────────────────────────
+GRPS_WEIGHTS = {"instability": 0.0, "volatility_premium": 0.5662115673853413, "vix": 0.43378843261465877}
+# Fitted on 21-day ETF volatility; measurement validity remains unestablished.
+
 # Geopolitical Risk Premium Score (GRPS) — output of scorer.py
 GRPS_THRESHOLDS = {
     "stable":   (None, 33),           # GRPS < 33
