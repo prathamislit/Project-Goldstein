@@ -39,3 +39,23 @@ Interpret the coefficients using their reported signs and intervals. Period resu
 | 21 days | 0.0960 | 0.0996 | **0.0797** | 0.0011 to 0.0062 |
 
 Source: local `outputs/weight_training/summary.json`, generated December 27, 2026. Lower MAE is better. These horizons share underlying observations. Earlier weights are shown only as an historical baseline. The independent measurement study is unfinished.
+
+## Interpretation and utility
+
+The 21-day objective set the regional event term to zero. A score built from
+these weights is mainly an ETF volatility and global VIX indicator. It cannot
+establish that a Middle East score detects Middle East threats, for example.
+Cross-region score differences can reflect ETF proxies rather than threats.
+
+The adjusted association is negative in the full sample. Within 2020–2022,
+the 21-day interval includes zero (estimate −0.0010, interval −0.0071 to
+0.0051). The pooled coefficient therefore should not be described as a stable
+positive risk effect. A lower volatility forecast error would also not prove
+that geopolitical events were measured accurately.
+
+The provisional score may help display market stress beside geopolitical
+events and prioritize cases for human review. It is not currently justified as
+an independent geopolitical risk index, an event detector, a trading signal,
+or a causal measure. To establish the stated purpose, compare blinded regional
+event labels and Caldara–Iacoviello country series, then repeat economic tests
+with clear publication times and unaffected-region controls.
